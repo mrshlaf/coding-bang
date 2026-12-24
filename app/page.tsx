@@ -27,7 +27,7 @@ const MOCK_REVIEWS = [
     name: "Rina Wijaya",
     project: "Toko Online Sejahtera",
     rating: 5,
-    text: "Hasilnya超出 ekspektasi. Website toko online saya jadi lebih cepat dan profesional. Prosesnya juga cepat banget!",
+    text: "Hasilnya melebihi ekspektasi. Website toko online saya jadi lebih cepat dan profesional. Prosesnya juga cepat banget!",
     initial: "RW",
   },
   {
